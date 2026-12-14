@@ -65,6 +65,12 @@ Detailed guide: [VA vs. FSTN vs. HTN vs. TN Segment LCD Comparison](https://www.
   - **MOQ**: Determined by LCD glass dimensions (mother-glass yield)
   - **Mass Production**: `20 days`
 
+## Русская версия (РФ и СНГ)
+- **Официальный сайт (RU/CIS)**: https://www.yuxiang-display.ru/
+- **Заказные сегментные ЖКИ (оснастка от $90, образцы от 7 дней)**: https://www.yuxiang-display.ru/monochrome-lcd-indicators/
+- **Заказная LCD-подсветка (Edge-Lit, Bottom-Lit, RGB)**: https://www.yuxiang-display.ru/led-backlight/
+- **Инженерные руководства (RU)**: [Стоимость оснастки и MOQ](https://www.yuxiang-display.ru/technology/custom-segment-lcd-tooling-cost-nre-moq-lead-time.html) | [Сравнение VA/FSTN/HTN/TN и диагностика](https://www.yuxiang-display.ru/technology/va-vs-fstn-vs-htn-vs-tn-segment-lcd-and-troubleshooting.html)
+
 ## Official Contact
 - **Company**: Shenzhen Yu Xiang Photoelectric Technology Co., Ltd. (Yuxiang Display)
 - **Custom Segment LCDs**: https://www.yuxiang-display.com/en/segment-display/
