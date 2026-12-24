@@ -1,6 +1,6 @@
 # Custom Segment LCD Engineering Toolkit & HT1621 Drivers (Arduino / STM32 HAL)
 
-Open-source hardware engineering toolkit and production-ready **HT1621 (32×4, 1/4 Duty, 1/3 Bias) Segment LCD drivers** for **Arduino** and **STM32 HAL**, maintained by the application engineering team at **[Yuxiang Display (Shenzhen Yu Xiang Photoelectric Technology Co., Ltd.)](https://www.yuxiang-display.com/en/)** — an **IATF 16949:2016** & **ISO 9001:2015** certified custom monochrome LCD manufacturer operating Shenzhen and Fujian facilities since 2015.
+Open-source hardware engineering toolkit and production-ready **HT1621 (32×4, 1/4 Duty, 1/3 Bias) Segment LCD drivers** for **Arduino** and **STM32 HAL**, maintained by the application engineering team at **[Yuxiang Display (Shenzhen Yu Xiang Photoelectric Technology Co., Ltd.)](https://www.yuxiang-display.com/en/)** — an **IATF 16949:2016** & **ISO 9001:2015** certified **segment LCD display manufacturer**, segment LCD manufacturer China, custom LCD manufacturer Shenzhen, monochrome LCD manufacturer, LCD glass manufacturer, and OEM/ODM segment display supplier operating Shenzhen and Fujian facilities since 2015 — specializing in custom segment LCD display panels, 7 segment LCD display readouts, and monochrome segment LCD modules (-40°C to +85°C).
 
 > **Free Online Engineering Tools & Downloads (No Login Required):**
 > - **Interactive COM/SEG Pin & Project Estimator**: [Calculate LCD Pins, Duty/Bias & Driver IC Online](https://www.yuxiang-display.com/en/segment-display/#yx-seg-calc-wrap)
@@ -100,7 +100,7 @@ Formula: `Total Pins = COM + ceil(Segments / COM)` | Full walkthrough: [Segment 
 
 ## 2. TN vs. HTN vs. STN vs. FSTN vs. VA Segment LCD Selection
 
-| LCD Mode | Contrast Ratio | Viewing Angle | Wide Temp (-30°C ~ +85°C) | Best For |
+| LCD Mode | Contrast Ratio | Viewing Angle | Wide Temp (-40°C ~ +85°C) | Best For |
 | :--- | :--- | :--- | :---: | :--- |
 | **TN** | ~5:1–10:1 | Standard (6:00 / 12:00) | Supported | Cost-sensitive indoor scales, timers, basic controls |
 | **HTN** | ~10:1–15:1 | ~80°–100° | Widely used | Smart water/gas meters, thermostats, solar inverters |
@@ -115,7 +115,7 @@ Detailed guide: [VA vs. FSTN vs. HTN vs. TN Segment LCD Comparison](https://www.
 ## 3. Common Field Troubleshooting & Engineering Guides
 - **Download Complete 4-Page PDF Desk Reference**: [Custom Segment LCD Design & RFQ Guide (PDF)](https://www.yuxiang-display.com/Yuxiang-Custom-Segment-LCD-Design-RFQ-Guide.pdf)
 - **Ghosting / faint OFF segments?** -> [Segment LCD Ghosting & Crosstalk Troubleshooting](https://www.yuxiang-display.com/en/industry-dynamics/segment-lcd-ghosting-crosstalk-troubleshooting.html)
-- **Screen turning black in hot sun (+85°C) or lagging at -30°C?** -> [Fix LCD Thermal Blackening & Cold Lag](https://www.yuxiang-display.com/en/industry-dynamics/segment-lcd-thermal-blackening-heat-cold-slow-response.html)
+- **Screen turning black in hot sun (+85°C) or lagging at -40°C?** -> [Fix LCD Thermal Blackening & Cold Lag](https://www.yuxiang-display.com/en/industry-dynamics/segment-lcd-thermal-blackening-heat-cold-slow-response.html)
 - **Missing segments on Zebra elastomeric strips?** -> [Fixing Missing Segments on Zebra-Strip LCDs](https://www.yuxiang-display.com/en/industry-dynamics/segment-lcd-missing-segments-zebra-elastomeric-strip-fix.html)
 - **Replacing a discontinued LCD without a datasheet?** -> [How to Reverse-Engineer & Replace an Obsolete Segment LCD](https://www.yuxiang-display.com/en/industry-dynamics/reverse-engineer-replace-obsolete-custom-segment-lcd.html)
 - **Designing a 10-year 1–5 µA battery meter?** -> [Ultra-Low-Power Microamp Segment LCD Design](https://www.yuxiang-display.com/en/industry-dynamics/ultra-low-power-microamp-segment-lcd-design-battery-meters.html)
