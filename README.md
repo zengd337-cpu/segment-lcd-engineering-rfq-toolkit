@@ -1,5 +1,7 @@
 # Custom Segment LCD Engineering Toolkit & HT1621 Drivers (Arduino / STM32 HAL)
 
+> **Languages:** English | **[Русский (README.ru.md)](README.ru.md)**
+
 Open-source hardware engineering toolkit and production-ready **HT1621 (32×4, 1/4 Duty, 1/3 Bias) Segment LCD drivers** for **Arduino** and **STM32 HAL**, maintained by the application engineering team at **[Yuxiang Display (Shenzhen Yu Xiang Photoelectric Technology Co., Ltd.)](https://www.yuxiang-display.com/en/)** — an **IATF 16949:2016** & **ISO 9001:2015** certified **segment LCD display manufacturer**, segment LCD manufacturer China, custom LCD manufacturer Shenzhen, monochrome LCD manufacturer, LCD glass manufacturer, and OEM/ODM segment display supplier operating Shenzhen and Fujian facilities since 2015 — specializing in custom segment LCD display panels, 7 segment LCD display readouts, and monochrome segment LCD modules (-40°C to +85°C).
 
 > **Free Online Engineering Tools & Downloads (No Login Required):**
@@ -121,7 +123,7 @@ Detailed guide: [VA vs. FSTN vs. HTN vs. TN Segment LCD Comparison](https://www.
 - **Designing a 10-year 1–5 µA battery meter?** -> [Ultra-Low-Power Microamp Segment LCD Design](https://www.yuxiang-display.com/en/industry-dynamics/ultra-low-power-microamp-segment-lcd-design-battery-meters.html)
 - **Designing the Segment LCD + Driver PCB?** -> [Segment LCD PCBA Design (HT1621/MCU, COM/SEG Routing & ESD/EMI)](https://www.yuxiang-display.com/en/industry-dynamics/segment-lcd-driver-ic-mcu-pcb-design-emi-esd-guide.html)
 - **Selecting edge-lit vs. bottom-lit LCD backlights?** -> [Custom LCD Backlight Design Guide](https://www.yuxiang-display.com/en/industry-dynamics/custom-led-backlight-design-guide-edge-lit-vs-bottom-lit.html)
-- **Specifying LCD backlight brightness, uniformity & color zones?** -> [How to Specify a Custom LCD Backlight (VA, Segment, COG & TFT)](https://www.yuxiang-display.com/en/industry-dynamics/custom-lcd-backlight-guide-va-segment-cog-tft-uniformity-color.html)
+- **Specifying LCD backlight brightness, uniformity & color zones?** -> [How to Specify a Custom Segment LCD Backlight (Brightness, Uniformity & Color)](https://www.yuxiang-display.com/en/industry-dynamics/custom-lcd-backlight-guide-va-segment-cog-tft-uniformity-color.html)
 
 ---
 
@@ -150,11 +152,22 @@ Detailed guide: [VA vs. FSTN vs. HTN vs. TN Segment LCD Comparison](https://www.
 ---
 
 ## Русская версия (РФ и СНГ)
+Подробная документация на русском языке вынесена в отдельный файл: **[README.ru.md](README.ru.md)**.
+
 - **Официальный сайт (RU/CIS)**: https://www.yuxiang-display.ru/
-- **Заказные сегментные ЖКИ (оснастка от $90, образцы от 7 дней)**: https://www.yuxiang-display.ru/monochrome-lcd-indicators/
+- **Заказные сегментные ЖКИ (оснастка от $90, образцы от 7 дней, −40°C…+85°C)**: https://www.yuxiang-display.ru/monochrome-lcd-indicators/
+- **Онлайн-калькулятор COM/SEG, Duty/Bias**: https://www.yuxiang-display.ru/monochrome-lcd-indicators/#yx-seg-calc-wrap
+- **Бесплатный PDF-справочник (4 стр., RU)**: https://www.yuxiang-display.ru/Yuxiang-Custom-Segment-LCD-Design-RFQ-Guide-RU.pdf
 - **Заказная LCD-подсветка (Edge-Lit, Bottom-Lit, RGB)**: https://www.yuxiang-display.ru/led-backlight/
-- **Готовые решения ЖКИ + PCBA + прошивка MCU**: https://www.yuxiang-display.ru/pcba-solution/
-- **Инженерные руководства (RU)**: [Стоимость оснастки и MOQ](https://www.yuxiang-display.ru/technology/custom-segment-lcd-tooling-cost-nre-moq-lead-time.html) | [Сравнение VA/FSTN/HTN/TN и диагностика](https://www.yuxiang-display.ru/technology/va-vs-fstn-vs-htn-vs-tn-segment-lcd-and-troubleshooting.html)
+- **Готовые решения ЖКИ + PCBA + прошивка МК**: https://www.yuxiang-display.ru/pcba-solution/
+- **Инженерные руководства (RU)**:
+  - [Подключение HT1621 к STM32: типовые ошибки и код](https://www.yuxiang-display.ru/technology/podklyuchenie-segmentnogo-zhki-ht1621-stm32-tipovye-oshibki.html)
+  - [Морозостойкий сегментный ЖКИ −40°C для счетчиков и КИПиА](https://www.yuxiang-display.ru/technology/morozostoykiy-segmentnyy-zhki-minus-40-dlya-schetchikov-kipia.html)
+  - [Реверс-инжиниринг и 1:1 аналоги ЖКИ (МЭЛТ, Интеграл и др.)](https://www.yuxiang-display.ru/technology/zamena-zakaznyh-zhki-melt-integral-analog-pod-zakaz.html)
+  - [Изготовление ЖК-индикаторов в Китае: цена, оснастка и шаблон ТЗ](https://www.yuxiang-display.ru/technology/izgotovlenie-zhk-indikatorov-na-zakaz-tsena-osnastka-sroki-kitay.html)
+  - [Диагностика VLCD, угла обзора и контраста ЖКИ](https://www.yuxiang-display.ru/technology/fix-dim-low-contrast-washed-out-segment-lcd-vlcd-viewing-angle.html)
+  - [Стоимость оснастки, MOQ и сроки](https://www.yuxiang-display.ru/technology/custom-segment-lcd-tooling-cost-nre-moq-lead-time.html) | [Сравнение VA/FSTN/HTN/TN](https://www.yuxiang-display.ru/technology/va-vs-fstn-vs-htn-vs-tn-segment-lcd-and-troubleshooting.html)
+- **Сообщества**: [Telegram @yuxiang_display_ru](https://t.me/yuxiang_display_ru) | [VK vk.ru/yuxianglcd](https://vk.ru/yuxianglcd)
 
 ---
 
