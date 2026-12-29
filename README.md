@@ -135,7 +135,7 @@ Detailed guide: [VA vs. FSTN vs. HTN vs. TN Segment LCD Comparison](https://www.
 3. Viewing Direction: [6:00 / 12:00 / VA Ultra-Wide]
 4. Operating Voltage & Driver IC: [e.g., 3.3V, 1/4 Duty, 1/3 Bias, HT1621 or STM32 LCD]
 5. Connector Type: [Metal DIP Pins / Zebra Strip / Heat-Seal / Custom ACF FPC]
-6. Operating Temperature: [0~+50°C / -20~+70°C / -30~+80°C / -40~+85°C Wide Temp]
+6. Operating Temperature: [0~+50°C / -20~+70°C / -40~+85°C Wide Temp]
 7. Custom LCD Backlight: [None / White / Amber / Blue / Green / Multi-Zone RGB]
 8. Turnkey PCBA + Firmware Needed?: [LCD Glass Only / Segment LCD Mounted on Custom PCBA + Firmware]
 9. Sample & Annual Volume Forecast: [Samples qty + estimated annual volume]
